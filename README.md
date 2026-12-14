@@ -33,6 +33,10 @@ Maintained by [Woxup](https://woxup.fr), a French B2B directory built entirely o
 - [RGE ADEME](https://www.data.gouv.fr/fr/datasets/professionnels-rge/) — 49k energy-renovation certified professionals
 - [Qualiopi](https://www.data.gouv.fr/fr/datasets/liste-publique-des-organismes-de-formation/) — 68k certified training organizations
 
+### Telecom & radio spectrum
+- [Observatoire ANFR 2G/3G/4G/5G](https://www.data.gouv.fr/fr/datasets/donnees-sur-les-installations-radioelectriques-de-plus-de-5-watts-1/) - ANFR, 800k+ authorized radio transmitters across France by operator, frequency band (700/1800/2100/2600/3500 MHz), and department
+- [France 5G NR & 2G Sunset Open-Data Observatory](https://github.com/tsebai/france-5g-anfr-observatory) - Zero-dependency Python CLI & weekly-updated audit of ANFR 5G 3.5 GHz (`n78`) / 700 MHz (`n28`) / 2100 MHz (`n1`) deployments and 2G GSM 900 shutdowns
+
 ### Health
 - [Annuaire de la Santé (RPPS)](https://www.data.gouv.fr/fr/datasets/annuaire-de-la-sante/) — 1M+ health professionals
 - [AMELI Annuaire Santé](https://www.data.gouv.fr/fr/datasets/annuaire-sante-de-l-assurance-maladie/) — Social Security health p
