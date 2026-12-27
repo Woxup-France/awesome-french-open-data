@@ -28,6 +28,7 @@ Maintained by [Woxup](https://woxup.fr), a French B2B directory built entirely o
 ### Real estate
 - [DVF DGFiP](https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/) — 20M+ real estate transactions 2021-2025
 - [RNIC ANHA](https://www.data.gouv.fr/fr/datasets/registre-national-dimmatriculation-des-coproprietes/) — 635k condominiums, 4,277 property managers
+- [Indice BEE du coût du chauffage (mensuel)](https://www.data.gouv.fr/datasets/indice-bee-du-cout-du-chauffage-mensuel) — Monthly heating-cost index by energy type (heat pump, gas, fuel oil, pellets, electricity), CSV, Licence Ouverte 2.0
 
 ### Certifications
 - [RGE ADEME](https://www.data.gouv.fr/fr/datasets/professionnels-rge/) — 49k energy-renovation certified professionals
